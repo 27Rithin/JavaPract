@@ -1,0 +1,12 @@
+
+public class Demo{
+        public static void main(String args[]) 			
+		 {
+			int x = 7;
+			System.out.println(x);
+			
+			var a = 78;
+			System.out.println(a);
+		}
+}
+
